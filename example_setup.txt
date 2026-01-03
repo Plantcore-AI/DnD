@@ -1,0 +1,52 @@
+Sinthome 7-Month Simulation — Environment Setup
+
+世界概述
+Sinthome 是一个以共产主义为最终目标的左翼社区。
+当前阶段的核心任务不是立场表达，而是在 经济、技术、政治 三个维度上，实现组织运作的专业化。
+本模拟覆盖 7 个月，用于测试：一个左翼社区是否能在不耗尽成员 Sanity 的前提下，建立可持续的组织能力。
+
+主要角色（部门）
+
+S.R.T.P.（理论—政治中枢）
+属性取向：Theory 极高，Execution 偏低，Sanity 稳定
+位置：171 Washington St（讲座 / 研讨场地）
+目标：为组织提供可用于决策的理论框架，而非纯解释
+
+回声（培训 / 咨询 / 内部稳定）
+属性取向：Execution 高，Sanity 管理能力强，Resources 有限
+位置：腾讯会议
+目标：将冲突、压力、来访转化为可继续行动的结构
+
+Workers Assist（WA）
+属性取向：Charisma 极高，Execution 高，Sanity 持续消耗
+位置：1415 Washington St（社区 / 唐人街场地）
+目标：维持社区服务不中断，同时避免成员被牺牲化
+
+香水（Idée Fixe，生产实验）
+属性取向：Aesthetics 高，Resources 可增长，Execution 项目型
+位置：波士顿随机场地（工作室 / 临时空间）
+目标：完成至少一次完整生产—销售周期
+
+工厂 / AI（技术—生产系统）
+属性取向：Execution 高上限，Theory 实践型增长，Sanity 波动
+位置：1615 Commonwealth Ave（工厂 / 技术现场）
+目标：完成至少一次真实场景落地并复盘失败
+
+自媒体 （传播）
+属性取向：Charisma 高，Resources 间接增长，Sanity 舆论压力
+位置：B站和小红书
+目标：建立稳定、可控的公共叙事
+
+场地（Locations）
+
+171 Washington St：S.R.T.P. 讲座 / 理论生产
+
+1415 Washington St：WA 社区实践
+
+B站和小红书：自媒体
+
+腾讯会议：回声 
+
+波士顿随机场地：香水生产 / 展示
+
+1615 Commonwealth Ave：工厂 / AI 技术现场

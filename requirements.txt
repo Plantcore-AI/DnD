@@ -1,0 +1,4 @@
+openai>=1.0.0
+json-repair>=0.7.0
+streamlit>=1.28.0
+
